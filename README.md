@@ -1,6 +1,6 @@
 # INARI Ultrawide
 
-Unofficial ultrawide fix for INARI. Beta, only briefly tested. Windows 64-bit.
+Unofficial ultrawide fix for INARI: The Seven Daughters Playtest/Demo, only briefly tested. Windows 64-bit.
 
 ## Install
 1. Download `InariUltrawide-0.5.0.zip` from [Releases](../../releases).
