@@ -26,6 +26,6 @@ dotnet build -c Release
 
 If the game is installed somewhere else, add `-p:GameDir="your game folder"`.
 
-Includes BepInEx 5.4.23.6.
+Includes [BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.6, licensed under LGPL-2.1.
 
 <img width="3440" height="1440" alt="image" src="https://github.com/user-attachments/assets/a78ecfbf-2a92-4f43-a31a-b7b16dda87bb" />
