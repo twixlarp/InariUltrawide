@@ -1,6 +1,6 @@
 # INARI: The Seven Daughters Ultrawide Fix
 
-Unofficial ultrawide fix for the INARI: The Seven Daughters Playtest/Demo. Windows 64-bit. Only briefly tested.
+Unofficial ultrawide fix for the INARI: The Seven Daughters Playtest/Demo. Windows 64-bit. Tested on 3440x1440.
 
 ## What it does
 - Removes the black bars so the game fills your screen
