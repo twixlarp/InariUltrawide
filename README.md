@@ -1,10 +1,31 @@
-# INARI Ultrawide
+# INARI: The Seven Daughters Ultrawide Fix
 
-Unofficial ultrawide fix for INARI: The Seven Daughters Playtest/Demo, only briefly tested. Windows 64-bit.
+Unofficial ultrawide fix for the INARI: The Seven Daughters Playtest/Demo. Windows 64-bit. Only briefly tested.
+
+## What it does
+- Removes the black bars so the game fills your screen
+- Sets the game to borderless fullscreen at your desktop resolution
+- Scales menus and HUD so they aren't cut off
 
 ## Install
 1. Download `InariUltrawide-0.5.0.zip` from [Releases](../../releases).
 2. Extract it into the game folder (where the game's .exe is).
 3. Start the game.
 
+Already using BepInEx 5? Just copy `InariUltrawide.dll` from the zip into `BepInEx\plugins`.
+
+## Uninstall
+Delete `BepInEx\plugins\InariUltrawide.dll`.
+
+## Build from source
+Install the .NET SDK and BepInEx 5, then run:
+
+```
+dotnet build -c Release
+```
+
+If the game is installed somewhere else, add `-p:GameDir="your game folder"`.
+
 Includes BepInEx 5.4.23.6.
+
+<img width="3440" height="1440" alt="image" src="https://github.com/user-attachments/assets/a78ecfbf-2a92-4f43-a31a-b7b16dda87bb" />
